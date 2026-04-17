@@ -187,5 +187,107 @@
   },
   "college-algebra/reference/index.qmd": {
     "index.html": "b1376f36"
+  },
+  "honors-precalc/modules/02-polynomials/index.qmd": {
+    "index.html": "00e4e3d5"
+  },
+  "honors-precalc/modules/02-polynomials/P1-poly-graphs.qmd": {
+    "P1-poly-graphs.html": "7d1ea05a"
+  },
+  "honors-precalc/modules/02-polynomials/P2-zeros.qmd": {
+    "P2-zeros.html": "0cafca13"
+  },
+  "honors-precalc/modules/02-polynomials/Q1-quadratic-graphs.qmd": {
+    "Q1-quadratic-graphs.html": "bba3efda"
+  },
+  "honors-precalc/modules/02-polynomials/Q2-quadratic-models.qmd": {
+    "Q2-quadratic-models.html": "bcf619db"
+  },
+  "honors-precalc/modules/00-intro/index.qmd": {
+    "index.html": "6d4cb6c1"
+  },
+  "honors-precalc/modules/06-polar/V1-polar.qmd": {
+    "V1-polar.html": "90dc60f7"
+  },
+  "honors-precalc/modules/06-polar/index.qmd": {
+    "index.html": "44417313"
+  },
+  "honors-precalc/modules/08-calculus/C3-riemann.qmd": {
+    "C3-riemann.html": "140fd8ab"
+  },
+  "honors-precalc/modules/08-calculus/C2-derivative.qmd": {
+    "C2-derivative.html": "29edcca7"
+  },
+  "honors-precalc/modules/08-calculus/index.qmd": {
+    "index.html": "85e4ff16"
+  },
+  "honors-precalc/modules/08-calculus/C1-limits-continuity.qmd": {
+    "C1-limits-continuity.html": "965915fe"
+  },
+  "honors-precalc/modules/05-trig/T3-inverse-equations.qmd": {
+    "T3-inverse-equations.html": "9eacba88"
+  },
+  "honors-precalc/modules/05-trig/T4-identities.qmd": {
+    "T4-identities.html": "456c1815"
+  },
+  "honors-precalc/modules/05-trig/T5-applications.qmd": {
+    "T5-applications.html": "5c5a28da"
+  },
+  "honors-precalc/modules/05-trig/index.qmd": {
+    "index.html": "8bc58e24"
+  },
+  "honors-precalc/modules/05-trig/T1-unit-circle.qmd": {
+    "T1-unit-circle.html": "ce538773"
+  },
+  "honors-precalc/modules/05-trig/T2-graphs.qmd": {
+    "T2-graphs.html": "c6350372"
+  },
+  "honors-precalc/modules/03-rational/index.qmd": {
+    "index.html": "d19498d8"
+  },
+  "honors-precalc/modules/03-rational/R1-key-features.qmd": {
+    "R1-key-features.html": "be7e7787"
+  },
+  "honors-precalc/modules/03-rational/R2-inequalities.qmd": {
+    "R2-inequalities.html": "abb73062"
+  },
+  "honors-precalc/modules/04-explog/E3-models.qmd": {
+    "E3-models.html": "6f88faaf"
+  },
+  "honors-precalc/modules/04-explog/index.qmd": {
+    "index.html": "3729b43d"
+  },
+  "honors-precalc/modules/04-explog/E1-composition.qmd": {
+    "E1-composition.html": "956ffc05"
+  },
+  "honors-precalc/modules/04-explog/E2-properties-equations.qmd": {
+    "E2-properties-equations.html": "5bae0382"
+  },
+  "honors-precalc/modules/07-sequences/S3-binomial.qmd": {
+    "S3-binomial.html": "b62c6c48"
+  },
+  "honors-precalc/modules/07-sequences/index.qmd": {
+    "index.html": "c91618e6"
+  },
+  "honors-precalc/modules/07-sequences/S2-induction.qmd": {
+    "S2-induction.html": "c470fd6f"
+  },
+  "honors-precalc/modules/07-sequences/S1-sequences-series.qmd": {
+    "S1-sequences-series.html": "2a22031c"
+  },
+  "honors-precalc/modules/01-functions/F2-rate-of-change.qmd": {
+    "F2-rate-of-change.html": "b335f80b"
+  },
+  "honors-precalc/modules/01-functions/F3-piecewise.qmd": {
+    "F3-piecewise.html": "5f4780ce"
+  },
+  "honors-precalc/modules/01-functions/index.qmd": {
+    "index.html": "0940b280"
+  },
+  "honors-precalc/modules/01-functions/F4-transformations.qmd": {
+    "F4-transformations.html": "4dd95040"
+  },
+  "honors-precalc/modules/01-functions/F1-behavior.qmd": {
+    "F1-behavior.html": "40eb8554"
   }
 }
