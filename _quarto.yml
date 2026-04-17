@@ -1,0 +1,177 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Mr. [Your Name] · Math"
+  description: "Honors Precalculus · College Algebra · Math Club"
+  favicon: assets/favicon.ico
+
+  # ── Top navbar ──────────────────────────────────────────────────────────────
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: "Honors Precalculus"
+        href: honors-precalc/index.qmd
+      - text: "College Algebra"
+        href: college-algebra/index.qmd
+      - text: "Math Club"
+        href: math-club/index.qmd
+    right:
+      - icon: search
+        href: search.html
+        aria-label: Search
+      - icon: github
+        href: https://github.com/YOUR-USERNAME/math-courses
+        aria-label: GitHub
+
+  # ── Sidebar (course-aware: changes based on which folder you're in) ─────────
+  sidebar:
+
+    - id: honors-precalc
+      title: "Honors Precalculus"
+      style: docked
+      search: true
+      contents:
+        - section: "📋 Course Info"
+          contents:
+            - honors-precalc/index.qmd
+            - honors-precalc/course-info/syllabus.qmd
+            - honors-precalc/course-info/objectives.qmd
+        - section: "0 · Intro & Review"
+          contents:
+            - honors-precalc/modules/00-intro/index.qmd
+        - section: "1 · Functions"
+          contents:
+            - honors-precalc/modules/01-functions/index.qmd
+            - honors-precalc/modules/01-functions/F1-behavior.qmd
+            - honors-precalc/modules/01-functions/F2-rate-of-change.qmd
+            - honors-precalc/modules/01-functions/F3-piecewise.qmd
+            - honors-precalc/modules/01-functions/F4-transformations.qmd
+        - section: "2 · Polynomial Functions"
+          contents:
+            - honors-precalc/modules/02-polynomials/index.qmd
+            - honors-precalc/modules/02-polynomials/Q1-quadratic-graphs.qmd
+            - honors-precalc/modules/02-polynomials/Q2-quadratic-models.qmd
+            - honors-precalc/modules/02-polynomials/P1-poly-graphs.qmd
+            - honors-precalc/modules/02-polynomials/P2-zeros.qmd
+        - section: "3 · Rational Functions"
+          contents:
+            - honors-precalc/modules/03-rational/index.qmd
+            - honors-precalc/modules/03-rational/R1-key-features.qmd
+            - honors-precalc/modules/03-rational/R2-inequalities.qmd
+        - section: "4 · Exponential & Log"
+          contents:
+            - honors-precalc/modules/04-explog/index.qmd
+            - honors-precalc/modules/04-explog/E1-composition.qmd
+            - honors-precalc/modules/04-explog/E2-properties-equations.qmd
+            - honors-precalc/modules/04-explog/E3-models.qmd
+        - section: "5 · Trigonometry"
+          contents:
+            - honors-precalc/modules/05-trig/index.qmd
+            - honors-precalc/modules/05-trig/T1-unit-circle.qmd
+            - honors-precalc/modules/05-trig/T2-graphs.qmd
+            - honors-precalc/modules/05-trig/T3-inverse-equations.qmd
+            - honors-precalc/modules/05-trig/T4-identities.qmd
+            - honors-precalc/modules/05-trig/T5-applications.qmd
+        - section: "6 · Polar Coordinates"
+          contents:
+            - honors-precalc/modules/06-polar/index.qmd
+            - honors-precalc/modules/06-polar/V1-polar.qmd
+        - section: "7 · Sequences & Series"
+          contents:
+            - honors-precalc/modules/07-sequences/index.qmd
+            - honors-precalc/modules/07-sequences/S1-sequences-series.qmd
+            - honors-precalc/modules/07-sequences/S2-induction.qmd
+            - honors-precalc/modules/07-sequences/S3-binomial.qmd
+        - section: "8 · Intro to Calculus"
+          contents:
+            - honors-precalc/modules/08-calculus/index.qmd
+            - honors-precalc/modules/08-calculus/C1-limits-continuity.qmd
+            - honors-precalc/modules/08-calculus/C2-derivative.qmd
+            - honors-precalc/modules/08-calculus/C3-riemann.qmd
+        - section: "📚 Reference"
+          contents:
+            - honors-precalc/reference/index.qmd
+            - honors-precalc/reference/trig-identities.qmd
+            - honors-precalc/reference/formulas.qmd
+
+    - id: college-algebra
+      title: "College Algebra"
+      style: docked
+      search: true
+      contents:
+        - section: "📋 Course Info"
+          contents:
+            - college-algebra/index.qmd
+            - college-algebra/course-info/syllabus.qmd
+            - college-algebra/course-info/objectives.qmd
+        - section: "1 · Review & Equations"
+          contents:
+            - college-algebra/modules/01-review/index.qmd
+        - section: "2 · Functions"
+          contents:
+            - college-algebra/modules/02-functions/index.qmd
+        - section: "3 · Linear & Quadratic"
+          contents:
+            - college-algebra/modules/03-linear-quadratic/index.qmd
+        - section: "4 · Polynomial Functions"
+          contents:
+            - college-algebra/modules/04-polynomials/index.qmd
+        - section: "5 · Rational Functions"
+          contents:
+            - college-algebra/modules/05-rational/index.qmd
+        - section: "6 · Exponential & Log"
+          contents:
+            - college-algebra/modules/06-explog/index.qmd
+        - section: "7 · Systems"
+          contents:
+            - college-algebra/modules/07-systems/index.qmd
+        - section: "📚 Reference"
+          contents:
+            - college-algebra/reference/index.qmd
+
+    - id: math-club
+      title: "Math Club"
+      style: docked
+      search: true
+      contents:
+        - section: "🏠 Home"
+          contents:
+            - math-club/index.qmd
+        - section: "🧩 Problem Sets"
+          contents:
+            - math-club/problems/index.qmd
+            - math-club/problems/2024-2025.qmd
+        - section: "🏆 Competition Prep"
+          contents:
+            - math-club/competition/index.qmd
+            - math-club/competition/amc-strategies.qmd
+            - math-club/competition/aime-topics.qmd
+        - section: "🔍 Explorations"
+          contents:
+            - math-club/explorations/index.qmd
+            - math-club/explorations/number-theory.qmd
+            - math-club/explorations/combinatorics.qmd
+            - math-club/explorations/proof-techniques.qmd
+        - section: "📎 Resources"
+          contents:
+            - math-club/resources/index.qmd
+
+  page-footer:
+    left: "© [Your Name] · [Your School]"
+    right: "Built with [Quarto](https://quarto.org)"
+
+# ── Output format ───────────────────────────────────────────────────────────
+format:
+  html:
+    theme:
+      - cosmo
+      # - assets/styles.scss
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    number-sections: false
+    smooth-scroll: true
+    html-math-method: katex

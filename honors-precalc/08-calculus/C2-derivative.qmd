@@ -1,0 +1,6 @@
+---
+title: "C.2 · The Derivative"
+subtitle: "Sullivan §14.4"
+---
+
+*Notes coming soon.*

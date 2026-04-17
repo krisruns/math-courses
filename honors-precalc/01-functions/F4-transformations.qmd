@@ -1,0 +1,25 @@
+---
+title: "F.4 · Transformations"
+subtitle: "Sullivan §2.5 · NC"
+---
+
+::: {.concept-box}
+[**F.4**]{.concept-id} I can identify parent functions and apply function
+transformations to write and graph functions.
+[§2.5 · NC]{.concept-ref}
+:::
+
+*Notes coming soon.*
+
+---
+
+## Learning Objectives
+
+::: {.obj-list}
+- Identify parent functions (linear, quadratic, cubic, square root,
+  cube root, absolute value, reciprocal)
+- Graph functions using vertical and horizontal shifts
+- Graph functions using compressions and stretches
+- Graph functions using reflections about the $x$-axis or $y$-axis
+- Combine multiple transformations to graph and write transformed functions
+:::

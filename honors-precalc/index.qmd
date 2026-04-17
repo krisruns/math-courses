@@ -1,0 +1,45 @@
+---
+title: "Honors Precalculus"
+subtitle: "Sullivan *Precalculus Enhanced with Graphing Utilities*, 8th ed."
+---
+
+Welcome to the course hub for **Honors Precalculus**. All notes, learning
+objectives, and reference materials live here. Use the sidebar to navigate
+by module, or search for a specific topic using the search bar above.
+
+---
+
+## Course Pathways
+
+This course serves three simultaneous audiences. Every objective is labeled
+to show where it fits:
+
+::: {.legend-box}
+**No tag** — required for all three: UofL Math 190 (Dual Credit), AP Calc AB,
+and AP Calc BC
+
+[DC]{.tag-dc} **Dual Credit only** — required for UofL Math 190 but not
+assessed on AP Calculus  
+[AB]{.tag-ab} [BC]{.tag-bc} **AB & BC** — assessed on AP Calculus but not
+part of Math 190 content
+
+[BC]{.tag-bc} **BC only** — relevant to BC Calculus but not assessed on AB or
+required for Math 190  
+[EXT]{.tag-ext} **Extension** — not required; taught as time allows
+:::
+
+---
+
+## Modules at a Glance
+
+| # | Module | Concepts |
+|---|--------|----------|
+| 0 | Introduction & Review | Prerequisites |
+| 1 | [Functions](modules/01-functions/index.qmd) | F.1 – F.4 |
+| 2 | [Polynomial Functions](modules/02-polynomials/index.qmd) | Q.1 – Q.2, P.1 – P.2 |
+| 3 | [Rational Functions](modules/03-rational/index.qmd) | R.1 – R.2 |
+| 4 | [Exponential & Logarithmic](modules/04-explog/index.qmd) | E.1 – E.3 |
+| 5 | [Trigonometry](modules/05-trig/index.qmd) | T.1 – T.5 |
+| 6 | [Polar Coordinates](modules/06-polar/index.qmd) | V.1 |
+| 7 | [Sequences & Series](modules/07-sequences/index.qmd) | S.1 – S.3 |
+| 8 | [Intro to Calculus](modules/08-calculus/index.qmd) | C.1 – C.3 |

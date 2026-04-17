@@ -1,0 +1,19 @@
+---
+title: "College Algebra"
+---
+
+Course hub for College Algebra. Use the sidebar to navigate by module.
+
+| # | Module |
+|---|--------|
+| 1 | [Review & Equations](modules/01-review/index.qmd) |
+| 2 | [Functions](modules/02-functions/index.qmd) |
+| 3 | [Linear & Quadratic Functions](modules/03-linear-quadratic/index.qmd) |
+| 4 | [Polynomial Functions](modules/04-polynomials/index.qmd) |
+| 5 | [Rational Functions](modules/05-rational/index.qmd) |
+| 6 | [Exponential & Logarithmic](modules/06-explog/index.qmd) |
+| 7 | [Systems of Equations](modules/07-systems/index.qmd) |
+
+::: {.callout-note}
+Grades and assignments are in **Schoology**.
+:::

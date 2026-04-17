@@ -1,0 +1,6 @@
+---
+title: "R.2 · Polynomial & Rational Inequalities"
+subtitle: "Sullivan §4.7"
+---
+
+*Notes coming soon.*

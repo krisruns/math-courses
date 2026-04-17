@@ -1,0 +1,6 @@
+---
+title: "S.2 · Mathematical Induction"
+subtitle: "Sullivan §12.4"
+---
+
+*Notes coming soon.*

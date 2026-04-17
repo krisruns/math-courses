@@ -1,0 +1,17 @@
+---
+title: "Number Theory"
+subtitle: "Divisibility · Modular Arithmetic · Primes"
+---
+
+## Euclidean Algorithm
+
+$$\gcd(a,b) = \gcd(b,\, a \bmod b)$$
+
+**Example:** $\gcd(252, 105) = \gcd(105, 42) = \gcd(42, 21) = 21$
+
+## Modular Arithmetic
+
+$a \equiv b \pmod{n}$ means $n \mid (a - b)$.
+
+**Fermat's Little Theorem:** If $p$ is prime and $p \nmid a$:
+$$a^{p-1} \equiv 1 \pmod{p}$$

@@ -1,0 +1,6 @@
+---
+title: "S.3 · Binomial Theorem"
+subtitle: "Sullivan §12.5"
+---
+
+*Notes coming soon.*

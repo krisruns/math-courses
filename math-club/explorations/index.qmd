@@ -1,0 +1,7 @@
+---
+title: "Explorations"
+---
+
+- [Number Theory](number-theory.qmd)
+- [Combinatorics & Counting](combinatorics.qmd)
+- [Proof Techniques](proof-techniques.qmd)

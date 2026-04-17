@@ -1,0 +1,94 @@
+---
+title: "Module 1 · Functions"
+subtitle: "Sullivan §2.1 – 2.5"
+---
+
+This module builds the core language of functions that underlies everything
+in calculus. By the end you should be able to describe, evaluate, transform,
+and combine functions fluently — both from formulas and from graphs.
+
+---
+
+## Concepts & Learning Objectives
+
+::: {.concept-box}
+[**F.1**]{.concept-id} I can describe and analyze the behavior of a function —
+including its domain, range, increasing/decreasing intervals, and extreme
+values — from equations and graphs.
+[§2.1 – 2.3]{.concept-ref}
+:::
+
+::: {.obj-list}
+- Describe a relation; determine whether a relation represents a function
+- Use function notation; find the value of a function
+- Find the difference quotient of a function
+- Find the domain of a function defined by an equation
+- Form the sum, difference, product, and quotient of two functions
+- Identify the graph of a function; obtain information from or about the
+  graph of a function
+- Identify even and odd functions from a graph and from an equation
+- Use a graph to determine where a function is increasing, decreasing, or
+  constant
+- Use a graph to locate local maxima and local minima; locate the absolute
+  maximum and absolute minimum
+- Use a graphing utility to approximate local maxima and determine where a
+  function is increasing or decreasing
+:::
+
+---
+
+::: {.concept-box}
+[**F.2**]{.concept-id} I can calculate the average rate of change of a
+function. I can write the equation of a secant line.
+[§2.3]{.concept-ref}
+:::
+
+::: {.obj-list}
+- Find the average rate of change of a function
+- Write the equation of the secant line through two points on a graph
+- Interpret rate of change in context
+- Evaluate and simplify difference quotients
+:::
+
+---
+
+::: {.concept-box}
+[**F.3**]{.concept-id} I can evaluate and write piecewise functions.
+[§2.4]{.concept-ref}
+:::
+
+::: {.obj-list}
+- Graph functions listed in the library of functions
+- Evaluate a piecewise-defined function at specific values
+- Write the definition of a piecewise function from a graph or context
+- Analyze the continuity of a piecewise-defined function
+:::
+
+---
+
+::: {.concept-box}
+[**F.4**]{.concept-id} I can identify parent functions and apply function
+transformations to write and graph functions.
+[§2.5 · NC]{.concept-ref}
+:::
+
+::: {.obj-list}
+- Identify parent functions (linear, quadratic, cubic, square root,
+  cube root, absolute value, reciprocal)
+- Graph functions using vertical and horizontal shifts
+- Graph functions using compressions and stretches
+- Graph functions using reflections about the $x$-axis or $y$-axis
+- Combine multiple transformations to graph and write transformed functions
+:::
+
+---
+
+## Notes
+
+The detailed notes for each concept are on their own pages. Use the sidebar
+or the links below.
+
+- [F.1 — Behavior of a Function](F1-behavior.qmd)
+- [F.2 — Average Rate of Change](F2-rate-of-change.qmd)
+- [F.3 — Piecewise Functions](F3-piecewise.qmd)
+- [F.4 — Transformations](F4-transformations.qmd)

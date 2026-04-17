@@ -1,0 +1,191 @@
+{
+  "honors-precalc/02-polynomials/index.qmd": {
+    "index.html": "2ac6e100"
+  },
+  "honors-precalc/02-polynomials/P1-poly-graphs.qmd": {
+    "P1-poly-graphs.html": "36f8ae28"
+  },
+  "honors-precalc/02-polynomials/P2-zeros.qmd": {
+    "P2-zeros.html": "ac213a40"
+  },
+  "honors-precalc/02-polynomials/Q1-quadratic-graphs.qmd": {
+    "Q1-quadratic-graphs.html": "0a783a0c"
+  },
+  "honors-precalc/02-polynomials/Q2-quadratic-models.qmd": {
+    "Q2-quadratic-models.html": "848dbc26"
+  },
+  "honors-precalc/00-intro/index.qmd": {
+    "index.html": "9e2e9ee4"
+  },
+  "honors-precalc/06-polar/V1-polar.qmd": {
+    "V1-polar.html": "1943e5ad"
+  },
+  "honors-precalc/06-polar/index.qmd": {
+    "index.html": "c627f4c2"
+  },
+  "honors-precalc/08-calculus/C3-riemann.qmd": {
+    "C3-riemann.html": "3efee465"
+  },
+  "honors-precalc/08-calculus/C2-derivative.qmd": {
+    "C2-derivative.html": "ea4aa727"
+  },
+  "honors-precalc/08-calculus/index.qmd": {
+    "index.html": "a6ce1e36"
+  },
+  "honors-precalc/08-calculus/C1-limits-continuity.qmd": {
+    "C1-limits-continuity.html": "14a46b62"
+  },
+  "honors-precalc/05-trig/T3-inverse-equations.qmd": {
+    "T3-inverse-equations.html": "e4139e47"
+  },
+  "honors-precalc/05-trig/T4-identities.qmd": {
+    "T4-identities.html": "c21321f9"
+  },
+  "honors-precalc/05-trig/T5-applications.qmd": {
+    "T5-applications.html": "344d91dc"
+  },
+  "honors-precalc/05-trig/index.qmd": {
+    "index.html": "3dbe463a"
+  },
+  "honors-precalc/05-trig/T1-unit-circle.qmd": {
+    "T1-unit-circle.html": "772f77dc"
+  },
+  "honors-precalc/05-trig/T2-graphs.qmd": {
+    "T2-graphs.html": "5e703096"
+  },
+  "honors-precalc/03-rational/index.qmd": {
+    "index.html": "1584dc59"
+  },
+  "honors-precalc/03-rational/R1-key-features.qmd": {
+    "R1-key-features.html": "fc74f719"
+  },
+  "honors-precalc/03-rational/R2-inequalities.qmd": {
+    "R2-inequalities.html": "00d20f36"
+  },
+  "honors-precalc/course-info/objectives.qmd": {
+    "objectives.html": "12b5b189"
+  },
+  "honors-precalc/course-info/syllabus.qmd": {
+    "syllabus.html": "1fbc1219"
+  },
+  "honors-precalc/index.qmd": {
+    "index.html": "1eef20a7"
+  },
+  "honors-precalc/04-explog/E3-models.qmd": {
+    "E3-models.html": "1ea280e1"
+  },
+  "honors-precalc/04-explog/index.qmd": {
+    "index.html": "1e22eea5"
+  },
+  "honors-precalc/04-explog/E1-composition.qmd": {
+    "E1-composition.html": "98b7cf89"
+  },
+  "honors-precalc/04-explog/E2-properties-equations.qmd": {
+    "E2-properties-equations.html": "49bdcbaf"
+  },
+  "honors-precalc/07-sequences/S3-binomial.qmd": {
+    "S3-binomial.html": "9620c69d"
+  },
+  "honors-precalc/07-sequences/index.qmd": {
+    "index.html": "a3253ab5"
+  },
+  "honors-precalc/07-sequences/S2-induction.qmd": {
+    "S2-induction.html": "5ca62f56"
+  },
+  "honors-precalc/07-sequences/S1-sequences-series.qmd": {
+    "S1-sequences-series.html": "c2472457"
+  },
+  "honors-precalc/reference/formulas.qmd": {
+    "formulas.html": "acf00683"
+  },
+  "honors-precalc/reference/index.qmd": {
+    "index.html": "e95b5cd4"
+  },
+  "honors-precalc/reference/trig-identities.qmd": {
+    "trig-identities.html": "3002167d"
+  },
+  "honors-precalc/01-functions/F2-rate-of-change.qmd": {
+    "F2-rate-of-change.html": "bee06228"
+  },
+  "honors-precalc/01-functions/F3-piecewise.qmd": {
+    "F3-piecewise.html": "041ec33d"
+  },
+  "honors-precalc/01-functions/index.qmd": {
+    "index.html": "1449088c"
+  },
+  "honors-precalc/01-functions/F4-transformations.qmd": {
+    "F4-transformations.html": "84537848"
+  },
+  "honors-precalc/01-functions/F1-behavior.qmd": {
+    "F1-behavior.html": "7d3c2568"
+  },
+  "index.qmd": {
+    "index.html": "9608517c"
+  },
+  "math-club/explorations/combinatorics.qmd": {
+    "combinatorics.html": "1b6a3454"
+  },
+  "math-club/explorations/index.qmd": {
+    "index.html": "fb2131e5"
+  },
+  "math-club/explorations/number-theory.qmd": {
+    "number-theory.html": "44cac4a0"
+  },
+  "math-club/explorations/proof-techniques.qmd": {
+    "proof-techniques.html": "cbb87265"
+  },
+  "math-club/resources/index.qmd": {
+    "index.html": "3e1c0854"
+  },
+  "math-club/problems/2024-2025.qmd": {
+    "2024-2025.html": "4e7caa2d"
+  },
+  "math-club/problems/index.qmd": {
+    "index.html": "75355d71"
+  },
+  "math-club/index.qmd": {
+    "index.html": "278c8f84"
+  },
+  "math-club/competition/amc-strategies.qmd": {
+    "amc-strategies.html": "fb43bea4"
+  },
+  "math-club/competition/index.qmd": {
+    "index.html": "8b822436"
+  },
+  "math-club/competition/aime-topics.qmd": {
+    "aime-topics.html": "739668c7"
+  },
+  "college-algebra/course-info/objectives.qmd": {
+    "objectives.html": "35cd651f"
+  },
+  "college-algebra/course-info/syllabus.qmd": {
+    "syllabus.html": "6bcb69b1"
+  },
+  "college-algebra/index.qmd": {
+    "index.html": "2a4a1c9e"
+  },
+  "college-algebra/modules/03-linear-quadratic/index.qmd": {
+    "index.html": "3934db25"
+  },
+  "college-algebra/modules/05-rational/index.qmd": {
+    "index.html": "decc3d68"
+  },
+  "college-algebra/modules/02-functions/index.qmd": {
+    "index.html": "4ccf24b4"
+  },
+  "college-algebra/modules/04-polynomials/index.qmd": {
+    "index.html": "40b86b57"
+  },
+  "college-algebra/modules/07-systems/index.qmd": {
+    "index.html": "1fa6af94"
+  },
+  "college-algebra/modules/06-explog/index.qmd": {
+    "index.html": "a9a8a812"
+  },
+  "college-algebra/modules/01-review/index.qmd": {
+    "index.html": "54b2fe9b"
+  },
+  "college-algebra/reference/index.qmd": {
+    "index.html": "b1376f36"
+  }
+}

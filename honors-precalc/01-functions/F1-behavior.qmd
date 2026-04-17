@@ -1,0 +1,140 @@
+---
+title: "F.1 · Behavior of a Function"
+subtitle: "Sullivan §2.1 – 2.3"
+---
+
+::: {.concept-box}
+[**F.1**]{.concept-id} I can describe and analyze the behavior of a function —
+including its domain, range, increasing/decreasing intervals, and extreme
+values — from equations and graphs.
+:::
+
+---
+
+## What Is a Function?
+
+A **relation** is any set of ordered pairs $(x, y)$. A **function** is a
+relation in which every input $x$ is paired with *exactly one* output $y$.
+
+> **Vertical Line Test:** A graph represents a function if and only if every
+> vertical line intersects the graph at most once.
+
+::: {.callout-tip}
+## Key language
+When we write $f(x)$, we read it as *"$f$ of $x$"*. This is **not**
+multiplication — it is function notation telling us the output value when the
+input is $x$.
+:::
+
+---
+
+## Domain and Range
+
+The **domain** of a function is the set of all allowable inputs. The
+**range** is the set of all resulting outputs.
+
+**Restrictions to watch for:**
+
+- Division by zero: exclude values that make a denominator zero
+- Even roots of negatives: require the radicand $\geq 0$
+- Logarithms: require the argument $> 0$
+
+### Example 1
+
+Find the domain of each function.
+
+**(a)** $f(x) = \dfrac{x - 4}{x^2 - 2x - 15}$
+
+Factor the denominator:
+$$x^2 - 2x - 15 = (x-5)(x+3) = 0 \implies x = 5,\; x = -3$$
+
+Domain: all real numbers except $x = -3$ and $x = 5$.
+
+$$\text{Domain: } (-\infty,\,-3)\cup(-3,\,5)\cup(5,\,\infty)$$
+
+**(b)** $g(t) = \sqrt{4 - 7t}$
+
+Require the radicand to be non-negative:
+$$4 - 7t \geq 0 \implies t \leq \frac{4}{7}$$
+
+$$\text{Domain: } \left(-\infty,\, \frac{4}{7}\right]$$
+
+---
+
+## Increasing, Decreasing, and Constant
+
+A function $f$ is:
+
+| Behavior | Condition |
+|----------|-----------|
+| **Increasing** on $(a,b)$ | $x_1 < x_2 \implies f(x_1) < f(x_2)$ |
+| **Decreasing** on $(a,b)$ | $x_1 < x_2 \implies f(x_1) > f(x_2)$ |
+| **Constant** on $(a,b)$   | $f(x_1) = f(x_2)$ for all $x_1, x_2$ |
+
+::: {.callout-note}
+Increasing/decreasing intervals are always written using **open intervals**
+because the behavior is defined at interior points, not endpoints.
+:::
+
+---
+
+## Local and Absolute Extrema
+
+A **local maximum** occurs at $x = c$ if $f(c) \geq f(x)$ for all $x$ near
+$c$. Similarly for a **local minimum**. The **absolute maximum** (or minimum)
+is the largest (or smallest) value over the entire domain.
+
+---
+
+## Even and Odd Functions
+
+| Type | Algebraic test | Graphical symmetry |
+|------|---------------|-------------------|
+| **Even** | $f(-x) = f(x)$ for all $x$ | Symmetric about the $y$-axis |
+| **Odd** | $f(-x) = -f(x)$ for all $x$ | Symmetric about the origin |
+
+### Example 2
+
+Determine whether $f(x) = x^4 - 3x^2$ is even, odd, or neither.
+
+$$f(-x) = (-x)^4 - 3(-x)^2 = x^4 - 3x^2 = f(x) \checkmark$$
+
+Since $f(-x) = f(x)$, the function is **even**.
+
+---
+
+## The Difference Quotient
+
+The **difference quotient** is foundational for calculus. For a function
+$f$:
+
+$$\frac{f(x+h) - f(x)}{h}, \quad h \neq 0$$
+
+### Example 3
+
+Find and simplify the difference quotient for $f(x) = 2x^2 - 5x + 3$.
+
+$$f(x+h) = 2(x+h)^2 - 5(x+h) + 3 = 2x^2 + 4xh + 2h^2 - 5x - 5h + 3$$
+
+$$f(x+h) - f(x) = 4xh + 2h^2 - 5h = h(4x + 2h - 5)$$
+
+$$\frac{f(x+h)-f(x)}{h} = \frac{h(4x+2h-5)}{h} = 4x + 2h - 5$$
+
+::: {.callout-tip}
+## Connection to Calculus
+As $h \to 0$, the difference quotient approaches $4x - 5$, which is the
+**derivative** $f'(x)$. This is exactly the computation you'll do in
+Calculus. [AB]{.tag-ab} [BC]{.tag-bc}
+:::
+
+---
+
+## Practice Problems
+
+*(Add links to your problem sets here, or embed problems directly.)*
+
+1. Find the domain and range of $h(x) = -2x^2 + 12x + 5$.
+2. Is $g(x) = 3x^3 - x$ even, odd, or neither? Justify algebraically.
+3. Find and simplify the difference quotient for $f(x) = -x^2 + 6x - 11$.
+4. Use a graph to identify intervals of increase/decrease and any local
+   extrema for $f(x) = x^3 - 3x + 1$.

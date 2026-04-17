@@ -1,0 +1,58 @@
+---
+title: "Mr. Horton · Math"
+subtitle: "St. Xavier High School"
+---
+
+Welcome. Use the navbar above to navigate to your course, or jump directly
+from the cards below.
+
+---
+
+:::: {.columns}
+
+::: {.column width="32%"}
+### 📐 Honors Precalculus
+Sullivan *Precalculus*, 8th ed.
+
+Notes, objectives, and reference
+materials for Honors Precalc —
+organized by concept across
+9 modules.
+
+[Go to course →](honors-precalc/index.qmd)
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="32%"}
+### 📊 College Algebra
+Course notes and learning objectives
+for College Algebra.
+
+[Go to course →](college-algebra/index.qmd)
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="28%"}
+### 🧮 Math Club
+Problem sets, competition prep,
+and mathematical explorations.
+
+[Go to club →](math-club/index.qmd)
+:::
+
+::::
+
+---
+
+::: {.callout-note}
+## For students
+All grades, assignments, and
+announcements remain in **Schoology**.
+This site is your content hub —
+notes, reference sheets, and
+practice problems.
+:::

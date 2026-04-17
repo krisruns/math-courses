@@ -1,0 +1,5 @@
+---
+title: "Problem Sets"
+---
+
+- [2024–2025 Problems](2024-2025.qmd)

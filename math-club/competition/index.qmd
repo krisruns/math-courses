@@ -1,0 +1,14 @@
+---
+title: "Competition Prep"
+subtitle: "AMC 10/12 · AIME · State"
+---
+
+| Competition | Typical Date |
+|-------------|-------------|
+| AMC 10/12 A | November |
+| AMC 10/12 B | November |
+| AIME | February |
+| State | Spring |
+
+- [AMC Strategies](amc-strategies.qmd)
+- [AIME Topics](aime-topics.qmd)

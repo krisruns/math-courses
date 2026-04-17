@@ -1,0 +1,21 @@
+---
+title: "F.3 · Piecewise Functions"
+subtitle: "Sullivan §2.4"
+---
+
+::: {.concept-box}
+[**F.3**]{.concept-id} I can evaluate and write piecewise functions.
+:::
+
+*Notes coming soon. Check back or see the textbook §2.4.*
+
+---
+
+## Learning Objectives
+
+::: {.obj-list}
+- Graph functions listed in the library of functions
+- Evaluate a piecewise-defined function at specific values
+- Write the definition of a piecewise function from a graph or context
+- Analyze the continuity of a piecewise-defined function
+:::

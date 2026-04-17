@@ -1,0 +1,9 @@
+---
+title: "2024–2025 Problem Sets"
+---
+
+## Week 1
+
+**Problem.** Find all integers $n$ such that $n^2 + 3n + 5$ is divisible by 5.
+
+*(Solution posted after the next meeting.)*

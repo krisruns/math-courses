@@ -1,0 +1,11 @@
+---
+title: "Math Club"
+subtitle: "Problem Solving · Competition Prep · Exploration"
+---
+
+Welcome to Math Club. This is where we go beyond the curriculum.
+
+- [Problem Sets](problems/index.qmd)
+- [Competition Prep](competition/index.qmd)
+- [Explorations](explorations/index.qmd)
+- [Resources](resources/index.qmd)

@@ -1,0 +1,6 @@
+---
+title: "P.1 · Polynomial Graphs & Zeros"
+subtitle: "Sullivan §4.1 – 4.2"
+---
+
+*Notes coming soon.*
