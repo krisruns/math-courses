@@ -168,7 +168,7 @@ format:
   html:
     theme:
       - cosmo
-      # - assets/styles.scss
+      - assets/styles.scss
     toc: true
     toc-depth: 3
     toc-title: "On this page"
